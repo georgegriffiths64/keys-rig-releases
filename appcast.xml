@@ -3,6 +3,23 @@
     <channel>
         <title>Keys Rig</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Sun, 27 Dec 2026 12:57:38 +0000</pubDate>
+            <sparkle:version>0.1.1</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keys Rig 0.1.1
+
+- **Sound packs:** double-click a `.keysrigpack` file and Keys Rig installs its sounds, with a progress bar, then
+  opens its concert ready to play. A newer pack installs over the old one and keeps any concert you've changed
+  (the new one goes beside it as "(pack 2)").
+- **First launch:** with no sounds yet, Keys Rig shows a welcome with **Install sound pack...**. It's also in the
+  File menu.
+]]></description>
+            <enclosure url="https://github.com/georgegriffiths64/keys-rig-releases/releases/download/v0.1.1/KeysRig-0.1.1.zip" length="9737393" type="application/octet-stream" sparkle:edSignature="Ew4209M+tq+8aZEuTyXVXbeudZ6r87/S//IjO4LI9KWr5orgm7fIfCwi6wc+shvEgMEBgWp7OR//P1GLf/G+CA=="/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Sat, 26 Dec 2026 19:45:06 +0000</pubDate>
             <sparkle:version>0.1.0</sparkle:version>
@@ -20,7 +37,7 @@ sounds on faders (pianos and keys, pads, loops and drones that follow the song's
   you're not playing: Keys Rig quits, updates and opens again. Nothing installs by itself.
   **Check for Updates...** in the same menu looks straight away.
 ]]></description>
-            <enclosure url="https://github.com/georgegriffiths64/keys-rig-releases/releases/download/v0.1.0/KeysRig-0.1.0.zip" length="9680781" type="application/octet-stream" sparkle:edSignature="7x+u4cMuIhOMdpp0JxxBam5OiZGCMwZt7j4FHiQB6O3AvQzv3RroEFJqfsq0Nv4N4n6XMeBFMeltrKVdPt6VAQ=="/>
+            <enclosure url="https://github.com/georgegriffiths64/keys-rig-releases/releases/download/v0.1.1/KeysRig-0.1.0.zip" length="9680781" type="application/octet-stream" sparkle:edSignature="7x+u4cMuIhOMdpp0JxxBam5OiZGCMwZt7j4FHiQB6O3AvQzv3RroEFJqfsq0Nv4N4n6XMeBFMeltrKVdPt6VAQ=="/>
         </item>
     </channel>
 </rss>
