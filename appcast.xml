@@ -1,6 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Keys Rig</title>
-  </channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Keys Rig</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sat, 26 Dec 2026 19:45:06 +0000</pubDate>
+            <sparkle:version>0.1.0</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Keys Rig 0.1.0
+
+The first copy of Keys Rig for you. It's George's keyboard rig for playing in church, all in one app: the song's
+sounds on faders (pianos and keys, pads, loops and drones that follow the song's key and tempo) and a click.
+
+- **Getting going:** plug in your keyboard, then Setup > Audio / MIDI... (⌘,) to pick your audio interface.
+- **Sounds and concerts** live in Music > Keys Rig in your home folder.
+- **Updates:** when there's a new version, the Menu button (and Setup) shows **Update to X now...**. Choose it when
+  you're not playing: Keys Rig quits, updates and opens again. Nothing installs by itself.
+  **Check for Updates...** in the same menu looks straight away.
+]]></description>
+            <enclosure url="https://github.com/georgegriffiths64/keys-rig-releases/releases/download/v0.1.0/KeysRig-0.1.0.zip" length="9680781" type="application/octet-stream" sparkle:edSignature="7x+u4cMuIhOMdpp0JxxBam5OiZGCMwZt7j4FHiQB6O3AvQzv3RroEFJqfsq0Nv4N4n6XMeBFMeltrKVdPt6VAQ=="/>
+        </item>
+    </channel>
 </rss>
